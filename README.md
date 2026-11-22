@@ -28,7 +28,7 @@ A C++ implementation of the classical Playfair cipher with encryption, decryptio
 
 1. Select **Encrypt (1)**.
 2. Enter the plaintext.
-3. Enter a encryption key.
+3. Enter an encryption key.
 4. The program generates a serialized Playfair message.
 
 ## Decryption
